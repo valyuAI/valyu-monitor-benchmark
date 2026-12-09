@@ -1,0 +1,21 @@
+{
+  "name": "valyu-monitor-benchmark",
+  "version": "1.0.0",
+  "description": "Reproducibility dataset, blind LLM-as-a-judge, and evaluation harness for the Valyu Monitor API Benchmark.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "score": "tsx scripts/score.ts",
+    "render": "tsx scripts/render.ts",
+    "verify-timestamps": "tsx scripts/verify-timestamps.ts",
+    "rejudge": "tsx scripts/rejudge.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.4"
+  }
+}

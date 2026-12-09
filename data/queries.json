@@ -1,0 +1,513 @@
+[
+  {
+    "id": "d4bfecfd233c",
+    "query": "Alert me when a new paper presents a reinforcement learning or other training method that improves the reasoning ability of large language models, such as reward modelling, process supervision, verifiable rewards or self-play, especially when it reports results on benchmarks for maths, coding or multi-step reasoning, and when it releases code, models or training recipes.",
+    "createdAt": 1795175718046,
+    "readAt": 1796744832811,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795175927355,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795175715681,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404079507,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795175716554,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795175716754,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  },
+  {
+    "id": "f28ec937ebb1",
+    "query": "Alert me when studies use single-cell RNA sequencing to identify transcriptional states, resistant cell populations or gene regulatory mechanisms associated with acquired resistance to targeted cancer therapies. Focus on EGFR inhibitors, immune checkpoint inhibitors and targeted kinase inhibitors.",
+    "createdAt": 1795267407571,
+    "readAt": 1796744819093,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267402631,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267405488,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404048401,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267406305,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267406446,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  },
+  {
+    "id": "36bde3798e8a",
+    "query": "Alert me when researchers develop machine learning models combining genomic, transcriptomic or proteomic biomarkers to predict response or resistance to immune checkpoint inhibitors, particularly PD-1, PD-L1 and CTLA-4 therapies. Prioritise independently validated patient cohorts.",
+    "createdAt": 1795267848172,
+    "readAt": 1796744805655,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267845448,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267845900,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404004423,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267846907,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267847101,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  },
+  {
+    "id": "007ca364ab3e",
+    "query": "Notify me when researchers develop or experimentally validate diffusion models, protein language models or structure-based generative methods for designing antibody, nanobody or protein binders against specific therapeutic targets. Prioritise experimental binding affinity and functional validation.",
+    "createdAt": 1795267891605,
+    "readAt": 1796744792087,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267889260,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267889670,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796403961804,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267890318,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1795267890492,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  },
+  {
+    "id": "9ae3ecde1780",
+    "query": "Alert me when a new paper introduces a method for KV-cache compression, speculative decoding, or quantization that speeds up LLM inference and reports measured throughput or latency benchmarks on open-weight models.",
+    "createdAt": 1796404635505,
+    "readAt": 1796744873316,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404634537,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404634680,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404634835,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404635358,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404635503,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  },
+  {
+    "id": "94aa734b73ad",
+    "query": "Alert me when a new paper proposes a generative or structure-based ML model for de novo small-molecule drug design or binding affinity prediction with wet-lab validation or prospective docking benchmarks.",
+    "createdAt": 1796404657387,
+    "readAt": 1796744859877,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404656516,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404656643,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404656801,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404657230,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404657387,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  },
+  {
+    "id": "b40e09ad994b",
+    "query": "Alert me when a new paper evaluates or trains LLM agents for real-world software engineering, terminal, or GUI computer-use tasks using execution-based benchmarks and reports pass rates or failure analyses.",
+    "createdAt": 1796404679549,
+    "readAt": 1796744846196,
+    "entries": [
+      {
+        "provider": "valyu",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404678343,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "perplexity",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404678551,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "firecrawl",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404678705,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "exa",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404679311,
+        "error": null,
+        "remoteId": null
+      },
+      {
+        "provider": "parallel",
+        "sources": [
+          "arxiv",
+          "pubmed",
+          "biorxiv",
+          "medrxiv",
+          "chemrxiv"
+        ],
+        "createdAt": 1796404679549,
+        "error": null,
+        "remoteId": null
+      }
+    ]
+  }
+]

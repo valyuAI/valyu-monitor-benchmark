@@ -1,0 +1,3778 @@
+[
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "exa",
+    "paper": "arxiv:2610.14699",
+    "at": 1796305646805,
+    "day": null,
+    "title": "Joint Discrete and \ud835\udc46\u2062\ud835\udc38\u2062(3) Diffusion for Protein Interface Design"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "exa",
+    "paper": "arxiv:2611.29935",
+    "at": 1795513538430,
+    "day": null,
+    "title": "GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2023.06.25.546468",
+    "at": 1796711662091,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "parallel",
+    "paper": "pmid:43095987",
+    "at": null,
+    "day": "2026-11-26",
+    "title": "Researchers used deep-learning design and partial diffusion to develop mini-protein binders targeting TROP2. They report improving binding a"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.29935",
+    "at": 1796386554000,
+    "day": null,
+    "title": "GABIF: An Adaptive Guided Graph Denoising Framework for Antibody ..."
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08103",
+    "at": 1796695056000,
+    "day": null,
+    "title": "Mol-1: Open Frontier Biomolecular Intelligence"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "perplexity",
+    "paper": "pmid:43068668",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Epitope-guided CDR engineering of VHH nanobodies targeting LasR quorum sensing in Pseudomonas aeruginosa validated by atomistic simulation and end-point binding free energy calculations"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "perplexity",
+    "paper": "pmid:43112745",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Site-agnostic binding confidence in de novo nanobody design: A structural audit of a 30,000-sequence Boltz campaign against KRAS G12D - PubMed"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08103",
+    "at": 1796691962204,
+    "day": null,
+    "title": "Mol-1: Open Frontier Biomolecular Intelligence"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "valyu",
+    "paper": "pmid:43072333",
+    "at": 1795494094046,
+    "day": null,
+    "title": "Design of mini-protein binders targeting CD46 to enhance complement-dependent cytotoxicity."
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "valyu",
+    "paper": "pmid:43076896",
+    "at": 1795584113670,
+    "day": null,
+    "title": "Selective suppression and biasing of chemokine receptors CCR9 and ACKR4 through targeting CCL25 with de novo miniproteins"
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "valyu",
+    "paper": "pmid:43095987",
+    "at": 1795710277837,
+    "day": null,
+    "title": "Design of High-Affinity Mini-Protein Drug Conjugates Targeting TROP2."
+  },
+  {
+    "benchmarkId": "007ca364ab3e",
+    "provider": "valyu",
+    "paper": "pmid:43102948",
+    "at": 1795843423645,
+    "day": null,
+    "title": "A spatial peroxisomal switch of AGPS drives ether lipid\u2013induced ferroptosis in vascular calcification"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2022.06.07.495219",
+    "at": 1796477203168,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2025.05.01.25326820",
+    "at": 1796477203168,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "parallel",
+    "paper": "pmid:42782170",
+    "at": null,
+    "day": "2026-12-02",
+    "title": "A study introduced EXPRESSO, a supervised machine-learning framework that predicts treatment response from pretreatment tumor transcriptomes"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "perplexity",
+    "paper": "pmid:42436798",
+    "at": 1796448831000,
+    "day": null,
+    "title": "Prognostic and immunological implications of a mitophagy-associated gene signature in bladder cancer"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "perplexity",
+    "paper": "pmid:43067142",
+    "at": 1796386554000,
+    "day": null,
+    "title": "PIRPath: A region-guided weakly supervised pathomics framework for neoadjuvant immunotherapy response prediction across multiple cancer types - PubMed"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "perplexity",
+    "paper": "pmid:43074133",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Integrative Single-Cell and Bulk RNA Sequencing Reveals a Pan-Cancer Treg Cell Signature Associated With Immunotherapy Resistance - PubMed"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "perplexity",
+    "paper": "pmid:43103184",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Single-cell and spatial transcriptomics define a fibroblast-mediated taurine metabolism signature for immunotherapy prediction and identify NAMPT as a stromal therapeutic target in colorectal cancer - PubMed"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "perplexity",
+    "paper": "pmid:43106353",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Deciphering somatic mutational processes and transcriptomic signatures reveals determinants of response or resistance to immune checkpoint blockade in NSCLC - PubMed"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "valyu",
+    "paper": "pmid:43065590",
+    "at": 1795346473301,
+    "day": null,
+    "title": "A single-cell transcriptomics-based prognostic model identifies TM4SF1 as a key promoter of malignant progression in lung adenocarcinoma"
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "valyu",
+    "paper": "pmid:43074133",
+    "at": 1795515845252,
+    "day": null,
+    "title": "Integrative Single-Cell and Bulk RNA Sequencing Reveals a Pan-Cancer Treg Cell Signature Associated With Immunotherapy Resistance."
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "valyu",
+    "paper": "pmid:43103184",
+    "at": 1795861758239,
+    "day": null,
+    "title": "Single-cell and spatial transcriptomics define a fibroblast-mediated taurine metabolism signature for immunotherapy prediction and identify NAMPT as a stromal therapeutic target in colorectal cancer."
+  },
+  {
+    "benchmarkId": "36bde3798e8a",
+    "provider": "valyu",
+    "paper": "pmid:43140409",
+    "at": 1796533712863,
+    "day": null,
+    "title": "Longitudinal blood multi-omics identifies immune-inflammatory trajectories associated with recurrence and response during immune checkpoint inhibitor-containing therapy in pancreatic ductal adenocarcinoma."
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "exa",
+    "paper": "arxiv:2612.10833",
+    "at": 1796717560585,
+    "day": null,
+    "title": "HRFlowNet: Hierarchical Reaction-Driven GFlowNet for Million-Scale Building-Block Libraries"
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2024.12.27.629537",
+    "at": 1796456816102,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2025.05.10.653107",
+    "at": 1796735491205,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "firecrawl",
+    "paper": "doi:10.26434/chemrxiv.15008163",
+    "at": 1796416901472,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "firecrawl",
+    "paper": "doi:10.26434/chemrxiv.15010760",
+    "at": 1796735491205,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "firecrawl",
+    "paper": "pmid:42572360",
+    "at": 1796456816102,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "94aa734b73ad",
+    "provider": "firecrawl",
+    "paper": "pmid:42957731",
+    "at": 1796416901472,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "exa",
+    "paper": "arxiv:2606.18587",
+    "at": 1796718809500,
+    "day": null,
+    "title": "Dual Dimensionality for Local and Global Attention"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "exa",
+    "paper": "arxiv:2610.02800",
+    "at": 1796405522408,
+    "day": null,
+    "title": "[2610.02800] BitNest: Bit-Nested Speculative Decoding for Memory-Efficient LLM Inference Acceleration"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "exa",
+    "paper": "arxiv:2612.04377",
+    "at": 1796405522408,
+    "day": null,
+    "title": "1Introduction"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "exa",
+    "paper": "arxiv:2612.06276",
+    "at": 1796455790975,
+    "day": null,
+    "title": "Not Every Token Deserves Softmax"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "exa",
+    "paper": "arxiv:2612.07603",
+    "at": 1796718809500,
+    "day": null,
+    "title": "Run Exact, Rest Compressed:Slot-Efficient Recurrent State Caching for Hybrid LLM Serving"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "firecrawl",
+    "paper": "pmid:42158289",
+    "at": 1796690502156,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "firecrawl",
+    "paper": "pmid:42536416",
+    "at": 1796690502156,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "parallel",
+    "paper": "arxiv:2505.09388",
+    "at": null,
+    "day": "2026-12-04",
+    "title": "The paper introduces Cadence, a per-step controller for speculative decoding that limits request-level delay. In tests serving Qwen3-32B wit"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "parallel",
+    "paper": "arxiv:2612.04294",
+    "at": null,
+    "day": "2026-12-04",
+    "title": "The paper introduces Cadence, a per-step controller for speculative decoding that limits request-level delay. In tests serving Qwen3-32B wit"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.04814",
+    "at": 1796405059000,
+    "day": null,
+    "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.05048",
+    "at": 1796410159000,
+    "day": null,
+    "title": "Native Draft Architectures for Speculative Decoding in the Coding Era"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.05672",
+    "at": 1796663787000,
+    "day": null,
+    "title": "Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.06330",
+    "at": 1796663787000,
+    "day": null,
+    "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08211",
+    "at": 1796699958000,
+    "day": null,
+    "title": "SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10360",
+    "at": 1796710638000,
+    "day": null,
+    "title": "1Introduction"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07418",
+    "at": 1796611870486,
+    "day": null,
+    "title": "PACE: Predicting Action-Critical Evidence for KV Cache Compression in GUI Agents"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07885",
+    "at": 1796614870420,
+    "day": null,
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08211",
+    "at": 1796692320740,
+    "day": null,
+    "title": "SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08713",
+    "at": 1796695608032,
+    "day": null,
+    "title": "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08874",
+    "at": 1796696665556,
+    "day": null,
+    "title": "LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09298",
+    "at": 1796699484533,
+    "day": null,
+    "title": "Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09699",
+    "at": 1796702510284,
+    "day": null,
+    "title": "Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09708",
+    "at": 1796702570507,
+    "day": null,
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09983",
+    "at": 1796703494191,
+    "day": null,
+    "title": "Averages Hide Needles: Tilted Chunk Summaries with Exact Outliers for Long-Context Attention"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10052",
+    "at": 1796703890847,
+    "day": null,
+    "title": "Training at Long Context via an Adaptive-Size Refreshable Memory"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10360",
+    "at": 1796706127838,
+    "day": null,
+    "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10513",
+    "at": 1796706774403,
+    "day": null,
+    "title": "LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11484",
+    "at": 1796712650922,
+    "day": null,
+    "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11533",
+    "at": 1796712975900,
+    "day": null,
+    "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers"
+  },
+  {
+    "benchmarkId": "9ae3ecde1780",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11620",
+    "at": 1796713627875,
+    "day": null,
+    "title": "What Learned KV-Cache Compensation Actually Repairs"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.04357",
+    "at": 1796407688138,
+    "day": null,
+    "title": "Grounded Policy Learning for Computer Use Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.04874",
+    "at": 1796407688138,
+    "day": null,
+    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.04946",
+    "at": 1796407688138,
+    "day": null,
+    "title": "Predict the Product, Not the Observation:Product-Level World Models for Coding Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.05569",
+    "at": 1796407688138,
+    "day": null,
+    "title": "See, Plan, Act: Aligning Task Progress and Action Execution in GUI Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.05657",
+    "at": 1796407688138,
+    "day": null,
+    "title": "1Introduction"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.06106",
+    "at": 1796454522610,
+    "day": null,
+    "title": "PQCMigrate-Bench: Can LLM Agents perform Real-World Post-Quantum Cryptographic Migrations?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.07307",
+    "at": 1796717134907,
+    "day": null,
+    "title": "GoodCodeBench: Evaluating Repository-Level MaintainabilityAgents from Real Code Reviews"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.10994",
+    "at": 1796724546497,
+    "day": null,
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "exa",
+    "paper": "arxiv:2612.11614",
+    "at": 1796728081207,
+    "day": null,
+    "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "firecrawl",
+    "paper": "arxiv:2612.11030",
+    "at": 1796726487607,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "firecrawl",
+    "paper": "pmid:41912700",
+    "at": 1796463693679,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "firecrawl",
+    "paper": "pmid:42746527",
+    "at": 1796497853916,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "parallel",
+    "paper": "arxiv:2612.07455",
+    "at": 1796681400000,
+    "day": "2026-12-07",
+    "title": "A study of the S-Code coding harness reports that verified repair experiences improve success on recurring coding and terminal tasks by 10.6"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.04613",
+    "at": 1796663787000,
+    "day": null,
+    "title": "Don\u2019t Over-Engineer It: AI Coding Agents Write Too Much Code, and a Short Prompt Reduces ItThanks: Accepted at the AAAI-27 Workshop on Agentic Software Engineering (AgenticSE), Montr\u00e9al, 2027."
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.05192",
+    "at": 1796470281000,
+    "day": null,
+    "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.06816",
+    "at": 1796663787000,
+    "day": null,
+    "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.07307",
+    "at": 1796708058000,
+    "day": null,
+    "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.07398",
+    "at": 1796663787000,
+    "day": null,
+    "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.07455",
+    "at": 1796663787000,
+    "day": null,
+    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08483",
+    "at": 1796695026000,
+    "day": null,
+    "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym Frontier Calibration, Hybrid-Kernel Systems, LoRA Trust Regions, and Trajectory-Audited Post-Training"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10395",
+    "at": 1796713219000,
+    "day": null,
+    "title": "1 Introduction"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10794",
+    "at": 1796720538000,
+    "day": null,
+    "title": "When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10884",
+    "at": 1796712798000,
+    "day": null,
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.11203",
+    "at": 1796713219000,
+    "day": null,
+    "title": "Terminal-Bench-Science: A Task-Level Analysis"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06629",
+    "at": 1796606942414,
+    "day": null,
+    "title": "EvoFoundry: Turning Experience into Enterprise Agent Capability"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06756",
+    "at": 1796607876926,
+    "day": null,
+    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06816",
+    "at": 1796608166793,
+    "day": null,
+    "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07271",
+    "at": 1796611042124,
+    "day": null,
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07307",
+    "at": 1796611194274,
+    "day": null,
+    "title": "ReviewBench-M: Evaluating Repository-Level Maintainability Agents from Real Code Reviews"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07398",
+    "at": 1796611752897,
+    "day": null,
+    "title": "Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07455",
+    "at": 1796612116800,
+    "day": null,
+    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07560",
+    "at": 1796612698192,
+    "day": null,
+    "title": "Learning an Independent Repair Agent from Counterfactual Rollouts"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07666",
+    "at": 1796613456849,
+    "day": null,
+    "title": "DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07780",
+    "at": 1796614179636,
+    "day": null,
+    "title": "When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07814",
+    "at": 1796614666628,
+    "day": null,
+    "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08451",
+    "at": 1796693939925,
+    "day": null,
+    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08483",
+    "at": 1796694209022,
+    "day": null,
+    "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08556",
+    "at": 1796694609025,
+    "day": null,
+    "title": "GUI-Geass: Reducing the Cost of GUI Agents via Region-of-Interest Observation"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08593",
+    "at": 1796694781298,
+    "day": null,
+    "title": "LiveWorldBench: Can Frontier Agents Operate in Live and Real-time Worlds?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08599",
+    "at": 1796694835405,
+    "day": null,
+    "title": "Mega-Prompt: Declarative Context Assembly"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08852",
+    "at": 1796696455408,
+    "day": null,
+    "title": "Specialize by Subtraction: Deployment-Specific Configuration of Coding Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08860",
+    "at": 1796696515799,
+    "day": null,
+    "title": "Vigil: Automating Symbolic Verification for Mobile GUI Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08921",
+    "at": 1796696878546,
+    "day": null,
+    "title": "Short Branching: Revealing Early Resolvability in Software Engineering Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09227",
+    "at": 1796698773106,
+    "day": null,
+    "title": "FieldMedic: On-box LLM Doctor for Linux Machines"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09311",
+    "at": 1796699566739,
+    "day": null,
+    "title": "RouteMatrix: Do Routers Adapt to Different Model Pools in Agentic Coding?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09314",
+    "at": 1796699577537,
+    "day": null,
+    "title": "Do AI Agent Teams Earn Their Keep? What Recursive Collective Intelligence Can Take Over from Human Oversight"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09483",
+    "at": 1796700701484,
+    "day": null,
+    "title": "Can Coding Agents Verify Their Own Diagnoses?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09551",
+    "at": 1796701484033,
+    "day": null,
+    "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09699",
+    "at": 1796702510284,
+    "day": null,
+    "title": "Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09708",
+    "at": 1796702570507,
+    "day": null,
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10269",
+    "at": 1796705211177,
+    "day": null,
+    "title": "Relay-Router: A Model Routing System for Real-World Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10354",
+    "at": 1796706108231,
+    "day": null,
+    "title": "Nanolize Code with Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10884",
+    "at": 1796709150553,
+    "day": null,
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10994",
+    "at": 1796709732039,
+    "day": null,
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11116",
+    "at": 1796710550241,
+    "day": null,
+    "title": "ClickWise: From Target Presence to Actionability in GUI Grounding"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11484",
+    "at": 1796712650922,
+    "day": null,
+    "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11614",
+    "at": 1796713587659,
+    "day": null,
+    "title": "When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Environment Drift"
+  },
+  {
+    "benchmarkId": "b40e09ad994b",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11711",
+    "at": 1796714496063,
+    "day": null,
+    "title": "Action Decision Models for Computer Use"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2505.23667",
+    "at": 1795599266660,
+    "day": null,
+    "title": "Fortune: Formula-Driven Reinforcement Learning for LLM Reasoning over Complex Tables"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2510.15414",
+    "at": 1795285912993,
+    "day": null,
+    "title": "[2510.15414] MARS: Reinforcing Multi-Agent Reasoning of LLMs through Self-Play in Strategic Games"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2511.09865",
+    "at": 1795890884884,
+    "day": null,
+    "title": "[2511.09865] In-Token Rationality Optimization: Towards Accurate and Concise LLM Reasoning via Self-Feedback"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2511.11373",
+    "at": 1795844039130,
+    "day": null,
+    "title": "[2511.11373] MarsRL: Advancing Multi-Agent Reasoning System via Reinforcement Learning with Agentic Pipeline Parallelism"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2511.16331",
+    "at": 1796009565436,
+    "day": null,
+    "title": "[2511.16331] Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2511.17938",
+    "at": 1795440738406,
+    "day": null,
+    "title": "[2511.17938] SPINE: Token-Selective Test-Time Reinforcement Learning with Entropy-Band Regularization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2601.03555",
+    "at": 1795973606785,
+    "day": null,
+    "title": "[2601.03555] SCRIBE: Structured Mid-Level Supervision for Tool-Using Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2602.04417",
+    "at": 1795185387285,
+    "day": null,
+    "title": "1Using EMA anchor policy and Top- k KL estimator significantly improves the performance of RL algorithms like GRPO."
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2602.12579",
+    "at": 1795595591807,
+    "day": null,
+    "title": "VI-CuRL: Stabilizing Verifier-Independent Reinforcement Learning Reasoning via Confidence-Guided Variance Reduction"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2604.26170",
+    "at": 1796304861051,
+    "day": null,
+    "title": "Learn Less, Evolve More: Data Selection for Self-Improving LLM Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2605.07274",
+    "at": 1795181546846,
+    "day": null,
+    "title": "Structured Role-Aware Policy Optimization for Multimodal Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2605.07461",
+    "at": 1796128508151,
+    "day": null,
+    "title": "Think-with-Rubrics: From External Evaluator to Internal Reasoning Guidance"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2605.20643",
+    "at": 1795181546846,
+    "day": null,
+    "title": "AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2606.05263",
+    "at": 1795185387285,
+    "day": null,
+    "title": "Learning Which Evidence-Seeking Decisions Matter:Calibrated Counterfactual Replay for Language Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2606.07367",
+    "at": 1796016869791,
+    "day": null,
+    "title": "[2606.07367] Self-evolving LLM agents with in-distribution Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2606.12908",
+    "at": 1796409183692,
+    "day": null,
+    "title": "SENTINEL: Weakness-Targeted Task Evolution for Training Multi-Turn Tool-Using LLM Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2606.29296",
+    "at": 1795869427167,
+    "day": null,
+    "title": "Process Advantage Signal Shaping: Advantage Construction for Process-Supervised Reinforcement Learning in LLM Reasoners"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2607.20543",
+    "at": 1795998909598,
+    "day": null,
+    "title": "[2607.20543] When RLVR Shrinks the Reasoning Boundary: Diagnosing Pass@\ud835\udc58 Inversion"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2607.25970",
+    "at": 1795894562223,
+    "day": null,
+    "title": "[2607.25970] Reinforcement Learning for Code Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2608.00220",
+    "at": 1796146543507,
+    "day": null,
+    "title": "Verifier-Induced Support Reshapingin On-Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2608.01014",
+    "at": 1796369585671,
+    "day": null,
+    "title": "CSPO: Hidden-State Cloud Geometry for Semi-Supervised Preference Optimization in LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2608.07437",
+    "at": 1795692853203,
+    "day": null,
+    "title": "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2609.29626",
+    "at": 1796020416676,
+    "day": null,
+    "title": "Recursive AI-Led Development of Frontier Industrial Coding Model"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2610.02039",
+    "at": 1796348052649,
+    "day": null,
+    "title": "[2610.02039] CARM: Cancellation-Aware Response Masking for LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2610.13184",
+    "at": 1795552357719,
+    "day": null,
+    "title": "AdaC-GRPO: Towards Mastering Long-Horizon Visual Sudoku Puzzles via Adaptive Curriculum Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2610.19687",
+    "at": 1796718884738,
+    "day": null,
+    "title": "Function-Space Temporal Self-Distillation for Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.03743",
+    "at": 1796275948061,
+    "day": null,
+    "title": "EvoMemState: Evolving Memory State for Personal Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.14949",
+    "at": 1795671254416,
+    "day": null,
+    "title": "RSI-PDEbench: A Benchmark for Self-Improving Agents in PDE Solving"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.23824",
+    "at": 1795199616118,
+    "day": null,
+    "title": "Evidence-Based Credit Assignmentfor Search-Augmented Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25135",
+    "at": 1795178003766,
+    "day": null,
+    "title": "Calibrated Decision Rewards: Training Language Models with a Judge That Knows How Sure It Is"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25191",
+    "at": 1795242710168,
+    "day": null,
+    "title": "Blind Spots Travel, Knowledge Stays Home:What RL Inherits from an LLM Judge"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25292",
+    "at": 1795185387285,
+    "day": null,
+    "title": "Cross-Question Reliable Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25446",
+    "at": 1795178003766,
+    "day": null,
+    "title": "PAIR-Med: Policy\u2013Reward Alternation for Iterative Refinement in Multilingual Medical Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25597",
+    "at": 1795192319180,
+    "day": null,
+    "title": "Decision-Focused Reinforcement Learning for LLM Post-Training"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25658",
+    "at": 1795221225670,
+    "day": null,
+    "title": "SiliconGym: A Versatile Reinforcement Learning Environment for Agentic EDA"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25926",
+    "at": 1795178003766,
+    "day": null,
+    "title": "ROAM-GRPO: Enforcing Reasoning Diversity in GRPO via Routed Off-mode Approach Mining"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.25989",
+    "at": 1795246491953,
+    "day": null,
+    "title": "Policy Improvement-Guided Replay for Continual Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26007",
+    "at": 1795253541533,
+    "day": null,
+    "title": "System-One RSI: Building Muscle Memory for Interactive Agents through Guided Practice"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26132",
+    "at": 1795181546846,
+    "day": null,
+    "title": "Sage-Evolve-Preview: Adaptive Observation for Post-Training Self-Improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26172",
+    "at": 1795178003766,
+    "day": null,
+    "title": "Budget Internalization: Fixed-Budget RLVR Trades Test-Time Scaling for In-Budget Accuracy"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26333",
+    "at": 1795181546846,
+    "day": null,
+    "title": "OceanCoder: A Verification-Guided Large Language Model for Automated Simulation Modelling in Ocean Engineering"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26342",
+    "at": 1795178003766,
+    "day": null,
+    "title": "Training LLMs to Follow Reasoning Instructionswith Minimal Edits"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26389",
+    "at": 1795260978748,
+    "day": null,
+    "title": "ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26510",
+    "at": 1795181546846,
+    "day": null,
+    "title": "AutoMaster: Autonomous Post-Training by Making the Same Model a Better Teacher"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26519",
+    "at": 1795268255293,
+    "day": null,
+    "title": "ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.26756",
+    "at": 1796423918186,
+    "day": null,
+    "title": "Reinforcement Learning Restores Reasoning after Corrupted SFT"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.29513",
+    "at": 1795505603083,
+    "day": null,
+    "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.29936",
+    "at": 1795512952068,
+    "day": null,
+    "title": "SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30090",
+    "at": 1795512952068,
+    "day": null,
+    "title": "Post-Training Agents for Long-Document Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30193",
+    "at": 1795566721956,
+    "day": null,
+    "title": "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30207",
+    "at": 1795512952068,
+    "day": null,
+    "title": "What Makes Good Data for Training Coding Agents?A Systematic Study on SWE-Gym"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30325",
+    "at": 1795512952068,
+    "day": null,
+    "title": "Verifiable On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30405",
+    "at": 1795520007227,
+    "day": null,
+    "title": "Optimistic Online Learning for Coding Agents with Aggregate Feedback"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30559",
+    "at": 1795516316316,
+    "day": null,
+    "title": "Learning What to Change: State-Verified Reinforcement Learning for Educational Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30617",
+    "at": 1795570609601,
+    "day": null,
+    "title": "Auxiliary Clues Aware\u2019s Geometry Problem Solving"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30627",
+    "at": 1795512952068,
+    "day": null,
+    "title": "From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.30881",
+    "at": 1795566721956,
+    "day": null,
+    "title": "AnchorCredit: Output-Anchored Credit Assignment for Structured Generation with Multiple Verifiable Rewards"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.31065",
+    "at": 1795516316316,
+    "day": null,
+    "title": "Decoupling Solving from Abstention: Single-Rollout Conformal Risk Control for Hard-Budget LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.31621",
+    "at": 1795584808692,
+    "day": null,
+    "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.31821",
+    "at": 1795577613675,
+    "day": null,
+    "title": "Exploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.31939",
+    "at": 1795588538628,
+    "day": null,
+    "title": "Beyond the Last Loop:Reinforcement Learning with a TeacherExtrapolated from the Model Itself"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32037",
+    "at": 1795620832534,
+    "day": null,
+    "title": "Online Environment Repair for Coding Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32131",
+    "at": 1795588538628,
+    "day": null,
+    "title": "Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32161",
+    "at": 1795595591807,
+    "day": null,
+    "title": "Making Evaluation Explicit Is Not Enough: Supervising the Evaluation Process in Generative Reward Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32166",
+    "at": 1795592265154,
+    "day": null,
+    "title": "RightDiff: Learning Generative Reward Modelsto Judge by the Right Differences"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32539",
+    "at": 1795602699711,
+    "day": null,
+    "title": "Avalon-M1: Reinforcement Learning from Collective Rewards"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32687",
+    "at": 1795592265154,
+    "day": null,
+    "title": "Are We Rewarding the Wrong Module? Module-Specific Policy Optimization for Multimodal Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32810",
+    "at": 1795595591807,
+    "day": null,
+    "title": "EPRO: Robust Policy Optimization Through anImperfect Execution-Policy Predictor"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.32884",
+    "at": 1795588538628,
+    "day": null,
+    "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.33064",
+    "at": 1795657038546,
+    "day": null,
+    "title": "U-Statistics-Powered LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.33102",
+    "at": 1795660432353,
+    "day": null,
+    "title": "Reinforcement Learning Can Be Recovered From Its Own Rollouts"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.33648",
+    "at": 1795667649031,
+    "day": null,
+    "title": "PRIOR: Pre-Call Reasoning in SFT andIts Influence on Tool-Use Retention under RL"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.33962",
+    "at": 1795667649031,
+    "day": null,
+    "title": "DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.34703",
+    "at": 1795675001829,
+    "day": null,
+    "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.34746",
+    "at": 1795685602139,
+    "day": null,
+    "title": "Briar: Martingale Belief Smoothing on Bifurcation-Guided Reasoning Trees"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.34777",
+    "at": 1795675001829,
+    "day": null,
+    "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.34928",
+    "at": 1795675001829,
+    "day": null,
+    "title": "Diverse Alternative Reasoning Traces for Hard Math Problems"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.39758",
+    "at": 1796110395738,
+    "day": null,
+    "title": "Steepest Paths First: The Initial Fisher Geometry of Reasoning RL"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.40290",
+    "at": 1796106719672,
+    "day": null,
+    "title": "RECAST: Training-Based Recursive Self-Improvement in VideoLLM"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2611.41862",
+    "at": 1796117745620,
+    "day": null,
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.01625",
+    "at": 1796193182593,
+    "day": null,
+    "title": "Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.02014",
+    "at": 1796254616441,
+    "day": null,
+    "title": "Beyond Reweighting: Architectural Post-Training for Reasoning LLMs"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.02058",
+    "at": 1796258162926,
+    "day": null,
+    "title": "Refresh or Reweight? Two Kinds of Training\u2013Inference Mismatchin LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.02167",
+    "at": 1796200315964,
+    "day": null,
+    "title": "Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.02448",
+    "at": 1796214743191,
+    "day": null,
+    "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.03069",
+    "at": 1796272351087,
+    "day": null,
+    "title": "From Self-Correction to Self-Evolution:Agentic Test-Time Learningfor Mathematical Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.03272",
+    "at": 1796344615747,
+    "day": null,
+    "title": "Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.03336",
+    "at": 1796344615747,
+    "day": null,
+    "title": "ProgramGen: Scalable Environment Constructionfor Long-Horizon Coding Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.03981",
+    "at": 1796275948061,
+    "day": null,
+    "title": "From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.04874",
+    "at": 1796355120961,
+    "day": null,
+    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.04920",
+    "at": 1796355120961,
+    "day": null,
+    "title": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.04946",
+    "at": 1796355120961,
+    "day": null,
+    "title": "Predict the Product, Not the Observation:Product-Level World Models for Coding Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.05203",
+    "at": 1796366008296,
+    "day": null,
+    "title": "DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.05253",
+    "at": 1796362556440,
+    "day": null,
+    "title": "Thoughtful Prediction for Data-Efficient Pretraining"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.05757",
+    "at": 1796438087226,
+    "day": null,
+    "title": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.07814",
+    "at": 1796740465168,
+    "day": null,
+    "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.09570",
+    "at": 1796722382992,
+    "day": null,
+    "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.09708",
+    "at": 1796722382992,
+    "day": null,
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.10086",
+    "at": 1796722382992,
+    "day": null,
+    "title": "Sample-Efficient Self-Training and Self-Play for Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.10167",
+    "at": 1796711538621,
+    "day": null,
+    "title": "What Do Imperfect Verifiers Teach Models?Persistent Susceptibility to Reward Hacking"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.10296",
+    "at": 1796715256256,
+    "day": null,
+    "title": "Strong Post-Training from Permissive, Reasoning-Dominant, Web-Scale Pretraining"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.10679",
+    "at": 1796715256256,
+    "day": null,
+    "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.10857",
+    "at": 1796715256256,
+    "day": null,
+    "title": "Proximal Actor-Critic"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "exa",
+    "paper": "arxiv:2612.11363",
+    "at": 1796722382992,
+    "day": null,
+    "title": "Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "arxiv:2612.11277",
+    "at": 1796725071805,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "arxiv:2612.11646",
+    "at": 1796725071805,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "doi:10.26434/chemrxiv-2025-12hfs",
+    "at": 1796424172554,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "doi:10.26434/chemrxiv-2025-85wpr",
+    "at": 1796413676082,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "doi:10.26434/chemrxiv.15001731",
+    "at": 1796424172554,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "pmid:36170386",
+    "at": 1796424172554,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "pmid:40962978",
+    "at": 1796413676082,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "firecrawl",
+    "paper": "pmid:41289126",
+    "at": 1796413676082,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.25292",
+    "at": null,
+    "day": "2026-11-20",
+    "title": "The paper introduces Skill-FT, which uses natural-language skills to guide a teacher model\u2019s behavior during rollout, and AutoMaster, an aut"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.25446",
+    "at": null,
+    "day": "2026-11-20",
+    "title": "A new PAIR-Med paper presents an alternating training framework in which a shared medical process-reward model and a multilingual reasoning "
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.25926",
+    "at": null,
+    "day": "2026-11-20",
+    "title": "The paper introduces ROAM-GRPO, an augmentation to GRPO that promotes exploration of distinct reasoning strategies and self-distills verifie"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.26510",
+    "at": null,
+    "day": "2026-11-20",
+    "title": "The paper introduces Skill-FT, which uses natural-language skills to guide a teacher model\u2019s behavior during rollout, and AutoMaster, an aut"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.26756",
+    "at": null,
+    "day": "2026-11-23",
+    "title": "In \u201cReinforcement Learning Unlearns Corrupted SFT Reasoning,\u201d the authors report that GRPO post-training restores GSM8K accuracy to roughly "
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.26787",
+    "at": null,
+    "day": "2026-11-23",
+    "title": "In \u201cReinforcement Learning Unlearns Corrupted SFT Reasoning,\u201d the authors report that GRPO post-training restores GSM8K accuracy to roughly "
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.29014",
+    "at": null,
+    "day": "2026-11-24",
+    "title": "\u201cSpatial-Zero: Self-Evolving Spatial Reasoning in Vision-Language Models from Zero Data\u201d presents an iterative self-evolution training frame"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.29147",
+    "at": null,
+    "day": "2026-11-24",
+    "title": "\u201cSpatial-Zero: Self-Evolving Spatial Reasoning in Vision-Language Models from Zero Data\u201d presents an iterative self-evolution training frame"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.30325",
+    "at": null,
+    "day": "2026-11-26",
+    "title": "PROVE (Protocol Reinforcement from Verified Evidence) introduces a multi-agent reinforcement-learning method that rewards verdicts according"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.30424",
+    "at": null,
+    "day": "2026-11-24",
+    "title": "\u201cSpatial-Zero: Self-Evolving Spatial Reasoning in Vision-Language Models from Zero Data\u201d presents an iterative self-evolution training frame"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.30627",
+    "at": null,
+    "day": "2026-11-24",
+    "title": "The paper introduces the Attention Process Reward Model (APRM), which uses hidden states and attention maps to provide internal reasoning re"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.31621",
+    "at": null,
+    "day": "2026-11-25",
+    "title": "\u201cCoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies\u201d shows that a student can learn a teacher\u2019s long-horizon policy from "
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.31821",
+    "at": null,
+    "day": "2026-11-25",
+    "title": "\u201cExploring Multi-Player Social Games as Verifiable Training Grounds for Large Language Models\u201d studies supervised fine-tuning and reinforcem"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.31939",
+    "at": null,
+    "day": "2026-11-26",
+    "title": "SPLICE creates local training targets from failed current-policy trajectories to address all-fail groups in reinforcement learning with veri"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.32539",
+    "at": null,
+    "day": "2026-11-25",
+    "title": "\u201cAvalon-M1: Reinforcement Learning from Collective Rewards\u201d introduces a recipe for jointly training language models to act as agent organis"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.32687",
+    "at": null,
+    "day": "2026-11-25",
+    "title": "\u201cAre We Rewarding the Wrong Module?\u201d presents Module-Specific Policy Optimization (MSPO), which separates optimization signals for multimoda"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.32734",
+    "at": null,
+    "day": "2026-11-25",
+    "title": "\u201cCoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies\u201d shows that a student can learn a teacher\u2019s long-horizon policy from "
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.32884",
+    "at": null,
+    "day": "2026-11-26",
+    "title": "SPLICE addresses all-fail groups in reinforcement learning with verifiable rewards by building local training targets from failed current-po"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2611.33148",
+    "at": null,
+    "day": "2026-11-25",
+    "title": "\u201cCoT-Proxy: Cross-Format Transfer for Distilling Long-Horizon Policies\u201d shows that a student can learn a teacher\u2019s long-horizon policy from "
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2612.00577",
+    "at": null,
+    "day": "2026-12-02",
+    "title": "The paper introduces On-Policy Self-Evolution (OPSE), a zero-data method that has a model synthesize math problems and teacher-only hints, t"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2612.00862",
+    "at": null,
+    "day": "2026-12-02",
+    "title": "LegoReview studies scaling code-review training data with verification. Training on review trajectories raises scores from 26.5 to 31.9 on D"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2612.03981",
+    "at": null,
+    "day": "2026-12-03",
+    "title": "The paper introduces TVRPO, a two-stage verifiable-reward policy-optimization framework for generating solvable math word problems. Its Solv"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "arxiv:2612.06546",
+    "at": 1796670600000,
+    "day": "2026-12-07",
+    "title": "The paper introduces tandem training for reinforcement learning with verifiable rewards: the model generates rollouts alongside a weaker fro"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "parallel",
+    "paper": "pmid:42685180",
+    "at": null,
+    "day": "2026-12-01",
+    "title": "A December 2026 paper presents Lingshu-Med, a medical-specialized multimodal language model trained through multiple stages, and investigate"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2505.23667",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Fortune: Formula-Driven Reinforcement Learning for LLM Reasoning over Complex Tables"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.26787",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Spatial Query Execution as Verifiable Rewards for Multi-step Spatial Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.29147",
+    "at": 1796386554000,
+    "day": null,
+    "title": "VeriLogic: Reinforcement Learning over Verifiable Logical Reasoning Traces"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.30325",
+    "at": 1796386554000,
+    "day": null,
+    "title": "[2611.30325] Verifiable On-Policy Distillation - arXiv.org"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.30627",
+    "at": 1796386554000,
+    "day": null,
+    "title": "From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.36404",
+    "at": 1796386554000,
+    "day": null,
+    "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.36732",
+    "at": 1796386554000,
+    "day": null,
+    "title": "MedFrame-R1: Reliable Reinforcement Learning Framework for a Baseline Medical MLLM with Multimodal Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.37191",
+    "at": 1796386554000,
+    "day": null,
+    "title": "SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.38931",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2611.40817",
+    "at": 1796386554000,
+    "day": null,
+    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.04036",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Pessimistic Process Supervision for Medical Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.04814",
+    "at": 1796405071000,
+    "day": null,
+    "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.05121",
+    "at": 1796502321000,
+    "day": null,
+    "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.06546",
+    "at": 1796663788000,
+    "day": null,
+    "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.06768",
+    "at": 1796663788000,
+    "day": null,
+    "title": "ReLPO: Resolution-Lifted Policy Optimization for Autoregressive\u2013Diffusion Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.07027",
+    "at": 1796663788000,
+    "day": null,
+    "title": "1Introduction"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.07676",
+    "at": 1796663846000,
+    "day": null,
+    "title": "1 Introduction"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08005",
+    "at": 1796723010000,
+    "day": null,
+    "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08174",
+    "at": 1796695057000,
+    "day": null,
+    "title": "CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08251",
+    "at": 1796695057000,
+    "day": null,
+    "title": "Off-Policy Hindsight Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08480",
+    "at": 1796697444000,
+    "day": null,
+    "title": "1Introduction"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08883",
+    "at": 1796702844000,
+    "day": null,
+    "title": "From Refined Skills to Better Agents: Rewarding Skill Adherence"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.08976",
+    "at": 1796704169000,
+    "day": null,
+    "title": "Transport KL: Sampler-Side Regularization for Off-Policy Language Model Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.09090",
+    "at": 1796706449000,
+    "day": null,
+    "title": "Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10086",
+    "at": 1796707590000,
+    "day": null,
+    "title": "Sample-Efficient Self-Training and Self-Play for Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10834",
+    "at": 1796738243000,
+    "day": null,
+    "title": "How to Train Your Swarm: Counterfactual Credit for Scalable Communication"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "arxiv:2612.10965",
+    "at": 1796711909000,
+    "day": null,
+    "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "perplexity",
+    "paper": "pmid:43102848",
+    "at": 1796386554000,
+    "day": null,
+    "title": "DEEMO-R1: De-identity Multimodal Emotion Recognition and Reasoning with Reinforcement Learning - PubMed"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.26787",
+    "at": 1795396358818,
+    "day": null,
+    "title": "Spatial Query Execution as Verifiable Rewards for Multi-step Spatial Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.26794",
+    "at": 1795396419969,
+    "day": null,
+    "title": "Beyond Final Answers: Interpretable Tumor Immune Microenvironment Reasoning from H&E and mIF"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.26803",
+    "at": 1795396513985,
+    "day": null,
+    "title": "Don't Discard Your Rollouts: Reusing Teacher RL Traces for Student Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27068",
+    "at": 1795398315863,
+    "day": null,
+    "title": "Decision Models Are General-Purpose Process Reward Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27125",
+    "at": 1795398664394,
+    "day": null,
+    "title": "When Students Fail to Learn from Teachers: Learning Dynamics of On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27148",
+    "at": 1795398839855,
+    "day": null,
+    "title": "Structure Over Scale: Rethinking Adaptation for Reinforcement Learning with Verifiable Rewards"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27227",
+    "at": 1795399387183,
+    "day": null,
+    "title": "CreditFilter: Calibrated Token Weights over the Within-Response Entropy Rank for RLVR"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27375",
+    "at": 1795400297054,
+    "day": null,
+    "title": "Gumbel Substitution: Removing Sampler Drift from RL Without Trusting the Sampler"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27443",
+    "at": 1795400790745,
+    "day": null,
+    "title": "Learning When to Ask: Advisor-Aware Post-Training for SLM Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.27570",
+    "at": 1795401688820,
+    "day": null,
+    "title": "WEIR: Watershed Exploration and Drift-Aware Prefix Shrinkage for Multi-Turn Agent Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28239",
+    "at": 1795483775633,
+    "day": null,
+    "title": "FinEvo: Recursive Self-Improvement for Long-Horizon Financial Modeling"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28298",
+    "at": 1795492131844,
+    "day": null,
+    "title": "Language Model Harnesses can be Compositional Generalizers"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28359",
+    "at": 1795484794020,
+    "day": null,
+    "title": "Contrastive On-Policy Distillation via Dual-Branch Supervision"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28502",
+    "at": 1795484853470,
+    "day": null,
+    "title": "Shoonya: Zero-Socket In-Process Small Language Models for Graph Databases with Schema-Epoch KV Caching, Live Catalog Logit Masking, and Verifier-Advantage Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28586",
+    "at": 1795489208056,
+    "day": null,
+    "title": "MedCoast: Semantic Abstraction of Reasoning Trajectories for Test-Time Biomedical Question Answering"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28669",
+    "at": 1795485737858,
+    "day": null,
+    "title": "Physical regime changes expose formula misuse in large language models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.28881",
+    "at": 1795488577310,
+    "day": null,
+    "title": "FormaFin: Verifiable Financial Analysis with Solver-Guided Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.29014",
+    "at": 1795490516124,
+    "day": null,
+    "title": "Population-Based Post-Training for Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.29142",
+    "at": 1795489447945,
+    "day": null,
+    "title": "RAVEC: Reward-Aligned Visual Evidence Correction"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.29147",
+    "at": 1795489467997,
+    "day": null,
+    "title": "VeriLogic: Reinforcement Learning over Verifiable Logical Reasoning Traces"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.29193",
+    "at": 1795489476861,
+    "day": null,
+    "title": "Direct Feedback Policy Optimization for AI Coding Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.29936",
+    "at": 1795494709176,
+    "day": null,
+    "title": "SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30090",
+    "at": 1795495211420,
+    "day": null,
+    "title": "Post-Training Agents for Long-Document Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30193",
+    "at": 1795496356205,
+    "day": null,
+    "title": "Visual-RFT++: Extending Visual Reinforcement Fine-Tuning to Multimodal Tool Use"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30207",
+    "at": 1795496407924,
+    "day": null,
+    "title": "What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30325",
+    "at": 1795496806129,
+    "day": null,
+    "title": "Verifiable On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30617",
+    "at": 1795498107619,
+    "day": null,
+    "title": "Auxiliary Clues Aware's Geometry Problem Solving"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30627",
+    "at": 1795498162521,
+    "day": null,
+    "title": "From Rewarding What Models Say to How They Think: Attention Process Reward Model for LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30662",
+    "at": 1795498362769,
+    "day": null,
+    "title": "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.30965",
+    "at": 1795500215429,
+    "day": null,
+    "title": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.31065",
+    "at": 1795500793262,
+    "day": null,
+    "title": "Decoupling Solving from Abstention: Single-Rollout Conformal Risk Control for Hard-Budget LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.31621",
+    "at": 1795570392673,
+    "day": null,
+    "title": "Self-Improving Long-Horizon Reasoning by Learning Summaries from Local Continuations"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.31939",
+    "at": 1795572371813,
+    "day": null,
+    "title": "Beyond the Last Loop: Reinforcement Learning with a Teacher Extrapolated from the Model Itself"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32131",
+    "at": 1795574572259,
+    "day": null,
+    "title": "Rethinking Reasoning Effort Training in Large Language Models: On-Policy Distillation or Reinforcement Learning?"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32147",
+    "at": 1795574728230,
+    "day": null,
+    "title": "ARS-VLM: Visually Aligned Augmented Random Search for Vision-Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32316",
+    "at": 1795577197154,
+    "day": null,
+    "title": "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32390",
+    "at": 1795577564101,
+    "day": null,
+    "title": "Evolve to Learn: Gradient-aligned experience evolution for model self-improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32452",
+    "at": 1795577905985,
+    "day": null,
+    "title": "The Teacher Is Already Inside: Self-Distilling Looped Language Models Beyond Their Last Loop"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32472",
+    "at": 1795578000765,
+    "day": null,
+    "title": "STAR: Counterfactual Dual-World Rollouts and Spatial Target Adaptive Reconstruction for Visual On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32539",
+    "at": 1795578240720,
+    "day": null,
+    "title": "Avalon-M1: Reinforcement Learning from Collective Rewards"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32660",
+    "at": 1795578840016,
+    "day": null,
+    "title": "Bathys: Advancing Deep Search Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32687",
+    "at": 1795578864746,
+    "day": null,
+    "title": "Are We Rewarding the Wrong Module? Module-Specific Policy Optimization for Multimodal Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32810",
+    "at": 1795579084364,
+    "day": null,
+    "title": "EPRO: Robust Policy Optimization Through an Imperfect Execution-Policy Predictor"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.32884",
+    "at": 1795579324997,
+    "day": null,
+    "title": "Lazy Agents Answer Against Their Own Beliefs: Reinforcement Learning with Verifiable Beliefs Teaches Them to Act on What They Believe"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.33064",
+    "at": 1795579920213,
+    "day": null,
+    "title": "U-Statistics-Powered LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.33648",
+    "at": 1795657741033,
+    "day": null,
+    "title": "PRIOR: Pre-Call Reasoning in SFT and Its Influence on Tool-Use Retention under RL"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.33827",
+    "at": 1795658942420,
+    "day": null,
+    "title": "FEAST: Fair and Efficient Adaptive Sampling for Task-Free On-Policy Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.33903",
+    "at": 1795659488255,
+    "day": null,
+    "title": "RelPRM: Grounding Visual Process Reward Models in Relational Evidence"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.33962",
+    "at": 1795659873010,
+    "day": null,
+    "title": "DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.34292",
+    "at": 1795662014641,
+    "day": null,
+    "title": "WebVibe: Multimodal Interactive Website Generation via Reverse Synthesis and Visual Self-Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.34746",
+    "at": 1795664537030,
+    "day": null,
+    "title": "BRIAR: Martingale Belief Smoothing on Bifurcation-Guided Reasoning Trees"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35156",
+    "at": 1796001217514,
+    "day": null,
+    "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35321",
+    "at": 1796002515954,
+    "day": null,
+    "title": "Verifying Visual Claims Step by Step for On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35388",
+    "at": 1796002869311,
+    "day": null,
+    "title": "Token-Level Credit Assignment via In-Context Value Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35651",
+    "at": 1796004582095,
+    "day": null,
+    "title": "Failed Rollouts Still Teach: Teacher-Free Supervision for Code Repair"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35669",
+    "at": 1796004721675,
+    "day": null,
+    "title": "Behavioral Traits as Privileged Supervision for Self-Distilled Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35691",
+    "at": 1796004830422,
+    "day": null,
+    "title": "VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.35727",
+    "at": 1796005072183,
+    "day": null,
+    "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.36016",
+    "at": 1796007105426,
+    "day": null,
+    "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.36164",
+    "at": 1796008067499,
+    "day": null,
+    "title": "Framing Goal-Directed Reasoning with Critique-Centric Refinement for LLM-Symbolic Planning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.36404",
+    "at": 1796009344249,
+    "day": null,
+    "title": "G3PO: Leveraging a Hybrid Use of Verifiability and Preference in Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37106",
+    "at": 1796013557829,
+    "day": null,
+    "title": "KwaiSQL: Preference-Optimized Selection for Enhanced Text-to-SQL Generation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37158",
+    "at": 1796013903151,
+    "day": null,
+    "title": "Beyond Sharpening: Proper Scoring Policy Optimization for Online LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37191",
+    "at": 1796014124997,
+    "day": null,
+    "title": "SPRM: From Cooperative Games to Marginal-Contribution Process Reward Modeling"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37274",
+    "at": 1796014602113,
+    "day": null,
+    "title": "Intern-Med: Step-Level Credit Assignment for Medical Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37368",
+    "at": 1796015113357,
+    "day": null,
+    "title": "Not All Tokens Should Be Treated Equally: Context Credits Reassignment"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37385",
+    "at": 1796015196066,
+    "day": null,
+    "title": "Reconciling Conflicting Signals in LLM Post-Training"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37624",
+    "at": 1796016620415,
+    "day": null,
+    "title": "ProCAP: Decomposing Credit Assignment for Long-Horizon Agentic Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37877",
+    "at": 1796017903008,
+    "day": null,
+    "title": "EchoMERIT: Unifying Clinical Experience, Tool Correction, and Deterministic Verification for Echocardiography Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37942",
+    "at": 1796018173042,
+    "day": null,
+    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.37943",
+    "at": 1796018175809,
+    "day": null,
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38242",
+    "at": 1796088018922,
+    "day": null,
+    "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38446",
+    "at": 1796089247611,
+    "day": null,
+    "title": "Ratio-Free Policy Optimization: A Bias-Variance View of On-Policy Fine-Tuning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38571",
+    "at": 1796090212168,
+    "day": null,
+    "title": "SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38637",
+    "at": 1796090469767,
+    "day": null,
+    "title": "OriGent: Post-Training Hardware Engineering Agents through Scalable Environment Synthesis"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38690",
+    "at": 1796091406227,
+    "day": null,
+    "title": "TeachRSI$^2$: Learning Structured Visual Relations for Multimodal Agent Self-Improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38931",
+    "at": 1796092883477,
+    "day": null,
+    "title": "Advantage Matching: A General Reinforcement Learning Framework for LLM Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.38946",
+    "at": 1796092957906,
+    "day": null,
+    "title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39100",
+    "at": 1796093649985,
+    "day": null,
+    "title": "VideoVera: Verifiable Process Reward for Video Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39330",
+    "at": 1796094712924,
+    "day": null,
+    "title": "SDCoder: LLM-Based Timing Constraint Generation via RL and Type-Routed Reference Injection"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39369",
+    "at": 1796094758164,
+    "day": null,
+    "title": "Thompson-Sampled Curriculum for GRPO: Improving the Accuracy-Rollout Efficiency Frontier"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39540",
+    "at": 1796096599845,
+    "day": null,
+    "title": "Natural-Language-to-GPML: Dual-Oracle Witness Synthesis, Orthogonal Subspace Merging, and Live Schema-Constrained Decoding for ISO/IEC 39075 Graph Queries"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39758",
+    "at": 1796097006668,
+    "day": null,
+    "title": "Steepest Paths First: The Initial Fisher Geometry of Reasoning RL"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39784",
+    "at": 1796097221178,
+    "day": null,
+    "title": "Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39843",
+    "at": 1796097584893,
+    "day": null,
+    "title": "Fork Preference Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.39967",
+    "at": 1796098201639,
+    "day": null,
+    "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40308",
+    "at": 1796100364713,
+    "day": null,
+    "title": "Same Answer, Different Evidence: Visual Dependence Rewards for Test-Time Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40388",
+    "at": 1796100651025,
+    "day": null,
+    "title": "Rethinking LLM Reasoning: From Explicit Trajectories to Latent Representations"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40402",
+    "at": 1796100690472,
+    "day": null,
+    "title": "Visual Evidence Prototype-Guided Policy Optimization for Visual Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40408",
+    "at": 1796100697779,
+    "day": null,
+    "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40560",
+    "at": 1796102220707,
+    "day": null,
+    "title": "StarCore: The Model that Dreams the Cybersecurity World"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40817",
+    "at": 1796103234621,
+    "day": null,
+    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.40952",
+    "at": 1796104100136,
+    "day": null,
+    "title": "Progress-Aware On-Policy Distillation for Multimodal Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.41224",
+    "at": 1796105714146,
+    "day": null,
+    "title": "LiT: Towards Efficient Training for Continual Learning Intelligence"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.41417",
+    "at": 1796106677090,
+    "day": null,
+    "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.41843",
+    "at": 1796109120754,
+    "day": null,
+    "title": "Decision-Relevant Predictions: Attention Management with Joint Scoring Rules"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2611.41862",
+    "at": 1796109182739,
+    "day": null,
+    "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.00078",
+    "at": 1796173924596,
+    "day": null,
+    "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.00307",
+    "at": 1796175342875,
+    "day": null,
+    "title": "Who Drew That Pixel? Fine-Grained Visual Attribution for Image-to-Code Generation and Editing"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.00364",
+    "at": 1796175699851,
+    "day": null,
+    "title": "Separating Base-Model and RL Contributions to Math Reasoning Gains"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.00514",
+    "at": 1796176635081,
+    "day": null,
+    "title": "LFM3 Technical Report"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.00577",
+    "at": 1796176962792,
+    "day": null,
+    "title": "Zero-Data On-Policy Self-Evolution of Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.00941",
+    "at": 1796179261112,
+    "day": null,
+    "title": "From Enterprise Pipelines to Agent Context: Distilling Compact Models for Schema Lineage"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.01081",
+    "at": 1796180021252,
+    "day": null,
+    "title": "Student Decisions Also Matter in On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.01473",
+    "at": 1796182948294,
+    "day": null,
+    "title": "Help Is Not Always a Cost: Difficulty-Aware RL for Efficient Hybrid Intelligence"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.02058",
+    "at": 1796185616695,
+    "day": null,
+    "title": "Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.02167",
+    "at": 1796186294694,
+    "day": null,
+    "title": "Duet-PRM: Factorizing Plan Reliability and Step Correctness in Process Reward Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.02240",
+    "at": 1796186676988,
+    "day": null,
+    "title": "The Harm Audits Can't See: How Reward-Model Bias Reaches Users"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.02821",
+    "at": 1796261358712,
+    "day": null,
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.03067",
+    "at": 1796263175480,
+    "day": null,
+    "title": "Shallow Training, Deep Gains: Scaling Reward Fine-Tuning Across Depths in Looped Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.03956",
+    "at": 1796269643015,
+    "day": null,
+    "title": "RLVR Makes Old Answers More Common on MATH-Perturb but Not on New Problems"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.03981",
+    "at": 1796269667017,
+    "day": null,
+    "title": "From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.04036",
+    "at": 1796269895053,
+    "day": null,
+    "title": "Pessimistic Process Supervision for Medical Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.04778",
+    "at": 1796376387109,
+    "day": null,
+    "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.04874",
+    "at": 1796378020567,
+    "day": null,
+    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.04946",
+    "at": 1796379330706,
+    "day": null,
+    "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.05163",
+    "at": 1796368533610,
+    "day": null,
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.05203",
+    "at": 1796353760006,
+    "day": null,
+    "title": "DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.05507",
+    "at": 1796385298225,
+    "day": null,
+    "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.05757",
+    "at": 1796359531594,
+    "day": null,
+    "title": "CARAT: Contrast-Aware Token-Normalized Rollout Allocation for Efficient Group-Relative Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.05871",
+    "at": 1796375556525,
+    "day": null,
+    "title": "GenesisPi: Bidirectional Attention and Multi-Teacher Distillation for Embodied Spatial Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06003",
+    "at": 1796372904145,
+    "day": null,
+    "title": "Towards Training Your Language Flow Model from Scratch"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06392",
+    "at": 1796605654495,
+    "day": null,
+    "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06439",
+    "at": 1796605857491,
+    "day": null,
+    "title": "Flux Learns to Write"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06666",
+    "at": 1796607198294,
+    "day": null,
+    "title": "Break the Loop with Good Attention: Visual-Attention-Based Probes in GRPO Rewards to Mitigate Repetition Collapse"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06757",
+    "at": 1796607983386,
+    "day": null,
+    "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06768",
+    "at": 1796607928769,
+    "day": null,
+    "title": "ReLPO: Resolution-Lifted Policy Optimization for RL Post-Training of Autoregressive--Diffusion Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.06988",
+    "at": 1796609242594,
+    "day": null,
+    "title": "Action-Contrast DPO: Agent Calibration with Competing Actions"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07173",
+    "at": 1796610422834,
+    "day": null,
+    "title": "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07193",
+    "at": 1796610507961,
+    "day": null,
+    "title": "Learning to Compose Visual Capabilities through Reinforcement Learning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07676",
+    "at": 1796613513790,
+    "day": null,
+    "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07712",
+    "at": 1796613966671,
+    "day": null,
+    "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07748",
+    "at": 1796613965013,
+    "day": null,
+    "title": "Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07814",
+    "at": 1796614666628,
+    "day": null,
+    "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.07885",
+    "at": 1796614870420,
+    "day": null,
+    "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08174",
+    "at": 1796692183025,
+    "day": null,
+    "title": "CoFE: Advancing Visual Document Understanding with Coarse-plus-Fine Encoding in Multimodal Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08251",
+    "at": 1796692559390,
+    "day": null,
+    "title": "Off-Policy Hindsight Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08326",
+    "at": 1796693120000,
+    "day": null,
+    "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08461",
+    "at": 1796694011978,
+    "day": null,
+    "title": "Causally De-duplicated On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08480",
+    "at": 1796694207707,
+    "day": null,
+    "title": "SN-Bridge: Stabilizing Off-Policy LLM Reinforcement Learning via Joint Self-Normalization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08483",
+    "at": 1796694209022,
+    "day": null,
+    "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.08936",
+    "at": 1796696982143,
+    "day": null,
+    "title": "Training a 4B Lean Prover with Search and Reinforcement Learning: A Matched-Budget Comparison of Expert Iteration and GRPO"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09090",
+    "at": 1796697960121,
+    "day": null,
+    "title": "Every Hint Is a Hypothesis: Teaching Reasoning Without Imitation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09357",
+    "at": 1796699680953,
+    "day": null,
+    "title": "Learning Multi-Turn Search with Sibling Action Values in Partial Trees"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09361",
+    "at": 1796699686631,
+    "day": null,
+    "title": "Learned Hindsight Credit Assignment for Long-Horizon LLM Agents"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09570",
+    "at": 1796701719057,
+    "day": null,
+    "title": "Making Self-Play Generalize for LLM Recursive Self-Improvement"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09625",
+    "at": 1796702278975,
+    "day": null,
+    "title": "AscendLLM: Agentic Post-Training for Ascend Kernel Generation and Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.09699",
+    "at": 1796702510284,
+    "day": null,
+    "title": "Splice Editor: Co-Designing Inference and Training for Agents That Write Code in Edits"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10041",
+    "at": 1796703830161,
+    "day": null,
+    "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10086",
+    "at": 1796704112398,
+    "day": null,
+    "title": "Sample-Efficient Self-Training and Self-Play for Large Language Models"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10549",
+    "at": 1796706964048,
+    "day": null,
+    "title": "Enhancing Visually Grounded Reasoning Through Counterfactual Cross-View Policy Optimization"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10599",
+    "at": 1796707246421,
+    "day": null,
+    "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10679",
+    "at": 1796707859939,
+    "day": null,
+    "title": "Interleaving and Process-Supervising Logical Reasoning with Verifiable Reasoning Structure"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.10857",
+    "at": 1796708940191,
+    "day": null,
+    "title": "Proximal Actor-Critic"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11061",
+    "at": 1796710238350,
+    "day": null,
+    "title": "DecompilAI: Training LLM Decompilers on Behaviour, Not Tests"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11064",
+    "at": 1796710245445,
+    "day": null,
+    "title": "Beyond Chance: Measuring and Reducing Within-Task Forgetting in RLVR"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11315",
+    "at": 1796711630046,
+    "day": null,
+    "title": "Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11322",
+    "at": 1796711683335,
+    "day": null,
+    "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11346",
+    "at": 1796711968845,
+    "day": null,
+    "title": "cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11363",
+    "at": 1796712038030,
+    "day": null,
+    "title": "Successful Trajectories Are Not Enough: Understanding Model-Dependent RL in Compositional Reasoning"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "arxiv:2612.11484",
+    "at": 1796712650922,
+    "day": null,
+    "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints"
+  },
+  {
+    "benchmarkId": "d4bfecfd233c",
+    "provider": "valyu",
+    "paper": "pmid:43086220",
+    "at": 1795757016247,
+    "day": null,
+    "title": "Supervising the search process produces reliable and generalizable information-seeking agents"
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2023.06.25.546468",
+    "at": 1796711763231,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2024.04.04.24305313",
+    "at": 1796408492297,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2024.11.01.621087",
+    "at": 1796418495288,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "doi:10.1101/2025.05.19.654081",
+    "at": 1796418495288,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:30061114",
+    "at": 1796408492297,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:33648534",
+    "at": 1796408492297,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:34027052",
+    "at": 1796408492297,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:38637658",
+    "at": 1796418495288,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:39060228",
+    "at": 1796500587469,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:39363009",
+    "at": 1796408492297,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:39955556",
+    "at": 1796418495288,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:41501023",
+    "at": 1796500587469,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:41619215",
+    "at": 1796418495288,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:42018044",
+    "at": 1796418495288,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "firecrawl",
+    "paper": "pmid:42582974",
+    "at": 1796500587469,
+    "day": null,
+    "title": null
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "perplexity",
+    "paper": "pmid:43074133",
+    "at": 1796386554000,
+    "day": null,
+    "title": "Integrative Single-Cell and Bulk RNA Sequencing Reveals a Pan-Cancer Treg Cell Signature Associated With Immunotherapy Resistance - PubMed"
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:42994431",
+    "at": 1795756958692,
+    "day": null,
+    "title": "Spatiotemporal dynamic evolution of the tumor microenvironment during neoadjuvant immunotherapy for bladder cancer"
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43065627",
+    "at": 1795327229276,
+    "day": null,
+    "title": "Replication-Stressed Malignant Epithelial Cells Are Associated with CCL18-Positive Macrophage Enrichment in Non-MPR NSCLC After Neoadjuvant Anlotinib plus PD-1 Blockade."
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43075063",
+    "at": 1795515873407,
+    "day": null,
+    "title": "Integration of bulk and single-cell transcriptomics via the Scissor algorithm reveals APOE-dependent cholesterol metabolic reprogramming in macrophages associated with osimertinib resistance in non-small cell lung cancer."
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43092035",
+    "at": 1795689037139,
+    "day": null,
+    "title": "Peripheral T-Cell Reprogramming Characterized by Actin Remodeling and Suppressive Communication in Pembrolizumab-Resistant Lung Adenocarcinoma."
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43095013",
+    "at": 1795710215467,
+    "day": null,
+    "title": "Spatial and single-cell transcriptomics identify a CD276-rich vascular matrix-associated CAF state linked to adverse outcomes under targeted therapy\u2013immunotherapy combinations in clear cell renal cell carcinoma"
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43095171",
+    "at": 1795710225880,
+    "day": null,
+    "title": "PKN2 Drives Immunotherapy Resistance by Inducing Neutrophil Extracellular Trap-Mediated T Cell Exclusion through the FOXC1-CXCL8 Pathway in Esophageal Squamous Cell Carcinoma"
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43132035",
+    "at": 1796358078187,
+    "day": null,
+    "title": "Gene dosage effects and tumor-immune co-evolution shape resistance to immune checkpoint blockade in melanoma."
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43139027",
+    "at": 1796444524477,
+    "day": null,
+    "title": "Coupled MAPK output and lineage identity define modes of osimertinib resistance in EGFR-mutant lung adenocarcinoma."
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43139028",
+    "at": 1796444524046,
+    "day": null,
+    "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC."
+  },
+  {
+    "benchmarkId": "f28ec937ebb1",
+    "provider": "valyu",
+    "paper": "pmid:43143009",
+    "at": 1796532685120,
+    "day": null,
+    "title": "A hypoxia-associated LAMC2\u207a malignant state is associated with stromal and immune microenvironments and unfavorable outcomes in HNSCC: Identification of BARX1 as a candidate regulator."
+  }
+]
